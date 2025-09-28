@@ -71,7 +71,7 @@ class _AdminEditTraineesState extends State<AdminEditTrainees> {
       }
       return trainee.cast<Trainee>();
     } catch (e) {
-      safePrint('Query failed: $e');
+      safePrint(e.runtimeType, 'Query failed: $e');
       return [];
     }
   }
